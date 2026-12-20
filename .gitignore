@@ -1,0 +1,11 @@
+/storage/
+*.sqlite
+*.sqlite-*
+*.db
+*.hash
+.env
+.env.*
+*.log
+*.bak
+*.zip
+*.tar.gz
